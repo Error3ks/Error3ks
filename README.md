@@ -1,16 +1,14 @@
-## Hi there 👋
+<h1 align="center">Вексор 🐾</h1>
+<p align="center"><strong>Редактор кода и утилиты для Windows</strong></p>
 
-<!--
-**Error3ks/Error3ks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Vexor Editor
 
-Here are some ideas to get you started:
+[Vexor](https://github.com/Error3ks/vexor-editor) — локальный редактор кода со справочником для начинающих, шаблонами HTML и предпросмотром в браузере.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Другие проекты
+
+| Проект | Что делает |
+| --- | --- |
+| **Хромосома** | Собирает быстрый запуск приложений в компактной панели Windows |
+| [DiskCare-Windows](https://github.com/Error3ks/DiskCare-Windows) | Помогает очищать диск Windows |
+| [ErrorTools](https://github.com/Error3ks/ErrorTools) | Собирает локальные инструменты для повседневных задач |
