@@ -1,4 +1,4 @@
-<h1 align="center">Вексор 🐾</h1>
+<h1 align="center">Вексор </h1>
 <p align="center"><strong>Редактор кода и утилиты для Windows</strong></p>
 
 ## Vexor Editor
